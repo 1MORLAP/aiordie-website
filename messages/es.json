@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "AI or Die agentes de IA",
     "headline_1": "Tu equipo de IA.",
-    "headline_2": "Tu infraestructura. Tu control. Nosotros solo lo construimos.",
+    "headline_2": "Lo ponemos en marcha en <platform>pebble.bot</platform>.",
     "subhead": "El soporte de IA es gratis. El soporte humano es premium.",
     "cta_consult": "Agenda una consultoría gratis"
   },
@@ -76,44 +76,15 @@
       "eyebrow": "Precios transparentes",
       "headline_1": "Construye tu equipo de IA",
       "headline_2": "sin aumentar headcount.",
-      "subhead": "No estás comprando acceso a una IA. Estás contratando un especialista — configurado para tu negocio, integrado en tus herramientas y mejorado de forma continua.",
-      "badge": "Tu equipo hace $330K de trabajo que la IA resuelve por $19,400"
+      "subhead": "Después de la entrega, puedes contratar asesoría si necesitas hacer cambios.",
+      "badge": "Ejemplo de coste del primer año: 9700 USD."
     },
     "tiers": {
       "headline": "Elige el tamaño de tu equipo",
-      "note": "Cada nivel incluye discovery, diseño, despliegue en tu infraestructura, capacitación, runbook y 5 horas de asesoría.",
+      "note": "Cada nivel incluye discovery, diseño, despliegue en pebble.bot, capacitación, runbook y 5 horas de asesoría.",
       "cta": "Despliega tu equipo de IA",
       "setup_suffix": "setup",
       "badge_popular": "Más popular"
-    },
-    "comparison": {
-      "headline": "No es un agente genérico. Es un experto configurado.",
-      "subhead": "La mayoría arranca con ChatGPT. Luego descubre los agentes. Luego entiende que los agentes solos no alcanzan. Esta es la foto completa.",
-      "tier1_label": "Nivel 1 — Asistente de IA",
-      "tier1_name": "ChatGPT / Claude",
-      "tier1_price": "~$20–200/mo, directo del proveedor",
-      "tier1_desc": "Una interfaz de chat. Brillante para responder preguntas, redactar texto y resumir documentos. Pero en cuanto cierras la pestaña, desaparece. Sin memoria. Sin iniciativa. Solo funciona cuando tú trabajas.",
-      "tier1_best": "Tareas puntuales, investigación, borradores. No para operar un negocio.",
-      "tier2_label": "Nivel 2 — Agente genérico",
-      "tier2_name": "OpenClaw y plataformas similares",
-      "tier2_price": "~$5–50/mo, autoservicio",
-      "tier2_desc": "Un paso adelante — el agente puede ejecutar acciones, operar de forma autónoma y conectarse a herramientas. Pero es una hoja en blanco. Tú lo configuras, tú lo guías, tú lo gestionas. La plataforma te da el auto. El motor lo sigues armando tú.",
-      "tier2_best": "Equipos técnicos que quieren construir su propio agente. Un toolkit, no una contratación.",
-      "tier3_label": "Nivel 3 — Especialista implementado",
-      "tier3_name": "AI or Die agente de IA",
-      "tier3_price": "$2,500/mo + $2,000 setup",
-      "tier3_desc": "Construido sobre OpenClaw — pero configurado de punta a punta para tu negocio por nuestro equipo. Hacemos nosotros los meses de configuración para que tú no tengas que hacerlo. Recibes un especialista que ya conoce a tus clientes, tu tono, tus herramientas y tus objetivos. Gestionas resultados, no prompts.",
-      "tier3_best": "Dueños de negocio que quieren delegar un rol — no construir un sistema.",
-      "best_for": "Mejor para",
-      "diy_why": "¿Por qué $2,500/mo vs $5/mo?",
-      "diy_p1": "OpenClaw cuesta $5/month porque te entrega la plataforma en bruto y tú haces todo el trabajo. Inviertes semanas — siendo realistas, meses — configurando prompts, conectando integraciones, entrenándolo con tu negocio y depurando fallas. La mayoría empieza, se frena y lo abandona en silencio. La plataforma no es el producto. El especialista configurado, implementado y operando sí lo es.",
-      "diy_p2": "El setup de $2,000 es que nosotros hagamos ese trabajo de meses en dos semanas. Los $2,500/month mantienen al agente al día — nuevos modelos, mejoras de rendimiento y ajustes continuos mientras tu negocio evoluciona. No estás pagando software. Estás pagando por un especialista que aparece todos los días y no deja caer la pelota.",
-      "diy_quote": "\"Podrías levantar OpenClaw tú mismo en una tarde — pero tu agente no va a conocer tu negocio, tus clientes ni tus SOPs. Esa parte toma semanas.\"",
-      "diy_quote_label": "Cómo se ve realmente un despliegue DIY",
-      "diy_vs_label": "OpenClaw DIY:",
-      "diy_vs_value": "$5/mo + 200+ horas de tu tiempo",
-      "aod_label": "AI or Die:",
-      "aod_value": "$2,500/mo + activo en 2 semanas"
     },
     "skills": {
       "eyebrow": "Nuestro IP. Tu ventaja.",
@@ -162,9 +133,9 @@
       "step05_badge": "1 hora · Liderada por humanos, asistida por IA",
       "step05_desc": "Tu agente de IA ya está activo. Te guiamos paso a paso — un consultor humano te muestra exactamente cómo funciona, qué puede manejar, dónde exigirle más y cómo sacarle máximo provecho desde el día uno. Sin documentación eterna. Una persona real te guía con tu agente real.",
       "step06_eyebrow": "Continuo",
-      "step06_title": "Soporte, optimización y upgrades",
-      "step06_badge": "IA + humano · Incluido en $2,500/mo",
-      "step06_desc": "Nunca te quedas solo. Tu agente de IA se monitorea, mejora y mantiene actualizado — nuevas versiones de modelos aplicadas automáticamente, rendimiento ajustado cada mes y una persona disponible cuando la necesites. El soporte es IA-first por velocidad, con respaldo humano para lo que de verdad importa."
+      "step06_title": "Asesoría opcional",
+      "step06_badge": "Desde 750 USD al mes",
+      "step06_desc": "Después de la entrega, puedes contratar asesoría si necesitas hacer cambios."
     },
     "features": {
       "headline": "Lo que incluye cada agente de IA"

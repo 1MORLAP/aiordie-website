@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "AI or Die AI team",
     "headline_1": "Your AI team.",
-    "headline_2": "Your infrastructure. Your control. We help you build it.",
+    "headline_2": "We deploy it on <platform>pebble.bot</platform>.",
     "subhead": "AI support is free. Human support is premium.",
     "cta_consult": "Book a Free Consult"
   },
@@ -76,44 +76,15 @@
       "eyebrow": "Transparent Pricing",
       "headline_1": "Build your AI team",
       "headline_2": "without building headcount.",
-      "subhead": "You're not buying access to an AI. You're hiring a specialist — configured for your business, integrated into your tools, and upgraded continuously.",
-      "badge": "Your team does $330K of work AI handles for $19,400"
+      "subhead": "We can help your team with changes after handoff.",
+      "badge": "Illustrative first-year cost: $9,700."
     },
     "tiers": {
       "headline": "Choose your team size",
-      "note": "Each tier includes discovery, design, deployment on your infrastructure, training, runbook, and 5 advisory hours.",
+      "note": "Each tier includes discovery, design, deployment on pebble.bot, training, runbook, and 5 advisory hours.",
       "cta": "Deploy your AI team",
       "setup_suffix": "setup",
       "badge_popular": "Most Popular"
-    },
-    "comparison": {
-      "headline": "Not a generic agent. A configured expert.",
-      "subhead": "Most people start with ChatGPT. Then they discover agents. Then they realize agents alone aren't enough. Here's the full picture.",
-      "tier1_label": "Tier 1 — AI Assistant",
-      "tier1_name": "ChatGPT / Claude",
-      "tier1_price": "~$20–200/mo, direct from provider",
-      "tier1_desc": "A chat interface. Brilliant at answering questions, drafting text, summarizing documents. But the moment you close the tab, it's gone. No memory. No initiative. It only works when you work.",
-      "tier1_best": "One-off tasks, research, drafts. Not for running a business.",
-      "tier2_label": "Tier 2 — Generic Agent",
-      "tier2_name": "OpenClaw & similar platforms",
-      "tier2_price": "~$5–50/mo, self-serve",
-      "tier2_desc": "A step up — the agent can take actions, run autonomously, and connect to tools. But it's a blank slate. You configure it, you prompt it, you manage it. The platform gives you a car. You still have to build the engine.",
-      "tier2_best": "Technical teams who want to build their own agent. A toolkit, not a hire.",
-      "tier3_label": "Tier 3 — Deployed Specialist",
-      "tier3_name": "AI direct report",
-      "tier3_price": "$2,500/mo + $2,000 setup",
-      "tier3_desc": "Built on OpenClaw — but configured end-to-end for your business by our team. We do the months of setup work so you don't have to. You get a specialist who already knows your clients, your tone, your tools, and your goals. You manage outcomes, not prompts.",
-      "tier3_best": "Business owners who want to hand off a role — not build a system.",
-      "best_for": "Best for",
-      "diy_why": "Why $2,500/mo vs $5/mo?",
-      "diy_p1": "OpenClaw costs $5/month because it gives you the raw platform and you do all the work. You spend weeks — realistically months — configuring prompts, wiring up integrations, training it on your business, and debugging failures. Most businesses start, stall, and quietly abandon it. The platform isn't the product. The configured, deployed, running specialist is the product.",
-      "diy_p2": "The $2,000 setup is us doing that months-long work in two weeks. The $2,500/month keeps the agent current — new model releases, performance improvements, and ongoing tuning as your business evolves. You're not paying for software. You're paying for a specialist who shows up every day and never drops the ball.",
-      "diy_quote": "\"You could spin up OpenClaw yourself in an afternoon — but your agent won't know your business, your clients, or your SOPs. That part takes weeks.\"",
-      "diy_quote_label": "What a DIY deploy actually looks like",
-      "diy_vs_label": "OpenClaw DIY:",
-      "diy_vs_value": "$5/mo + 200+ hours of your time",
-      "aod_label": "AI or Die:",
-      "aod_value": "$2,500/mo + live in 2 weeks"
     },
     "skills": {
       "eyebrow": "Our IP. Your advantage.",
@@ -162,9 +133,9 @@
       "step05_badge": "1 hour · Human-led, AI-assisted",
       "step05_desc": "Your AI direct report is live. We walk you through it together — a human consultant shows you exactly how it works, what it can handle, where to push it, and how to get the most out of it from day one. No documentation to wade through. A real person walks you through your actual agent.",
       "step06_eyebrow": "Ongoing",
-      "step06_title": "Support, Optimization & Upgrades",
-      "step06_badge": "AI + human · Included in $2,500/mo",
-      "step06_desc": "You're never on your own. Your AI direct report is monitored, improved, and kept current — new model releases applied automatically, performance tuned monthly, and a human available when you need one. Support is AI-first for speed, human-backed for anything that matters."
+      "step06_title": "Optional advisory",
+      "step06_badge": "From $750/month",
+      "step06_desc": "We can help your team with changes after handoff."
     },
     "features": {
       "headline": "What every AI direct report comes with"

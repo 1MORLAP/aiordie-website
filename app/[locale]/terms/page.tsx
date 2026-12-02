@@ -85,7 +85,7 @@ export default function TermsPage() {
               <h2 className="font-space-grotesk text-2xl font-bold text-[var(--text-primary)]">Ownership and infrastructure</h2>
               <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--text-secondary)]">
                 <li>You own all agent configurations and output files produced for your business.</li>
-                <li>Each client deployment runs on isolated infrastructure.</li>
+                <li>AI or Die deploys client agents on pebble.bot.</li>
                 <li>AI-generated content is labeled for transparency.</li>
               </ul>
             </article>

@@ -1,33 +1,34 @@
 # AI or Die
-> Your AI team. Your infrastructure. Your control. We deploy them. You own them.
+> AI or Die deploys your agents on pebble.bot and trains your team to use them.
 > Deploy + Train + Advise.
 
 ## Company
 - Name: AI or Die
 - Website: https://aiordie.now
+- Agent platform: https://pebble.bot
 - Book a free consult: https://calendar.notion.so/meet/tomaszwojewoda/aod
 - Offices: Miami, FL and Seattle, WA
 
 ## What We Do
-We deploy AI direct reports on your infrastructure, train your team to run independently, and provide optional advisory support.
+We deploy AI direct reports on pebble.bot, train your team to run independently, and provide optional advisory support.
 We do not operate as a managed service provider.
 
 Core model:
-1. Deploy, one-time build on your infrastructure
+1. Deploy, one-time build on pebble.bot
 2. Train, handoff, runbooks, and team training included
 3. Advise, optional monthly support for edge cases
 
 ## Pricing
 ### Deployment
-- Starter: $5,000, 1 to 2 agents
-- Growth: $10,000, 3 to 5 agents
-- Scale: $15,000 to $20,000, 6 to 10 agents
+- Starter: $2,500, 1 to 2 agents
+- Growth: $5,000, 3 to 5 agents
+- Scale: $7,500 to $10,000, 6 to 10 agents
 - Enterprise: custom, 10+ agents
 
 ### Advisory
-- Light: $1,500/mo, 4 hours
-- Standard: $2,500/mo, 8 hours
-- Priority: $4,000/mo, 16 hours
+- Light: $750/mo, 4 hours
+- Standard: $1,250/mo, 8 hours
+- Priority: $2,000/mo, 16 hours
 
 ## Support Escalation
 1. Ask your AI team, free
@@ -35,7 +36,7 @@ Core model:
 3. Optional AI or Die advisory, paid
 
 ## Proof
-- Tomek Group runs live on this stack
+- Tomek Group uses AI direct reports in its businesses
 - The website itself is maintained by an AI CMO
 - AI support is free. Human support is premium.
 - We sell deployment, not theory
