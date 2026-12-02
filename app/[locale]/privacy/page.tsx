@@ -106,8 +106,7 @@ export default function PrivacyPage() {
             <article className="rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-6 md:p-7">
               <h2 className="font-space-grotesk text-2xl font-bold text-[var(--text-primary)]">Data storage and retention</h2>
               <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
-                Client data is stored on isolated infrastructure based on your deployment tier:
-                Cloud, Private Cloud, or On-Premise.
+                We deploy client agents on pebble.bot. Contact us about storage or access requirements before sharing sensitive data with an agent.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">
                 We retain data only as long as needed to provide services, satisfy legal or contractual

@@ -6,25 +6,24 @@ import LiveFleetDashboard from "@/components/LiveFleetDashboard";
 import { BotIcon, CogIcon, UserIcon } from "@/components/Icons";
 import OrgChart from "@/components/OrgChart";
 import ScrollReveal from "@/components/ScrollReveal";
-import ArchitectureDiagram from "@/components/ArchitectureDiagram";
 
 const CONSULT_URL = "https://calendar.notion.so/meet/tomaszwojewoda/aod";
 
 export const metadata: Metadata = {
   title: "AI or Die — Deploy + Train + Advise",
   description:
-    "Your AI team. Your infrastructure. Your control. We deploy them. You own them.",
+    "AI or Die deploys your agents on pebble.bot and trains your team to use them.",
   openGraph: {
     title: "AI or Die — Deploy + Train + Advise",
     description:
-      "We deploy AI direct reports on your infrastructure, train your team, then hand over control.",
+      "We deploy AI direct reports on pebble.bot, train your team, then hand over control.",
     url: "https://aiordie.now",
   },
   twitter: {
     card: "summary_large_image",
     title: "AI or Die — Scale Leaders With AI Teams",
     description:
-      "AI support is free. Human support is premium.",
+      "AI or Die deploys agents on pebble.bot. Training is included, with optional advisory after handoff.",
   },
   alternates: { canonical: "https://aiordie.now" },
 };
@@ -35,7 +34,7 @@ const organizationJsonLd = {
   name: "AI or Die",
   url: "https://aiordie.now",
   description:
-    "AI direct reports deployed to existing leaders, so companies scale output without scaling headcount.",
+    "AI or Die deploys your agents on pebble.bot and trains your team to use them.",
   address: [
     {
       "@type": "PostalAddress",
@@ -110,127 +109,6 @@ const featuredRoles = [
   },
 ];
 
-const deploymentTiers = [
-  {
-    name: "Cloud",
-    icon: "cloud",
-    forWho: "For cloud-centric teams using SaaS tools like Google Drive, Dropbox, and cloud CRMs.",
-    how: "Hosted AI agents run in the cloud with industry-standard public models.",
-    models: "Anthropic (Claude), OpenAI",
-    cardClass: "border-[var(--border)] bg-[var(--bg-card)]",
-    textClass: "text-[var(--text-secondary)]",
-  },
-  {
-    name: "Private Cloud",
-    icon: "shield",
-    forWho: "For privacy-conscious cloud teams in regulated or sensitive environments.",
-    how: "Agents and private models are deployed on dedicated private cloud infrastructure.",
-    models: "Venice AI (private)",
-    cardClass: "border-[var(--border)] bg-[var(--bg-card)]",
-    textClass: "text-[var(--text-secondary)]",
-  },
-  {
-    name: "On-Premise",
-    icon: "server",
-    forWho: "For teams running in own data centers.",
-    how: "Models, agents, and infrastructure run fully on your own hardware.",
-    models: "Self-hosted open-source models",
-    cardClass: "border-[var(--border)] bg-[var(--bg-card)]",
-    textClass: "text-[var(--text-secondary)]",
-  },
-] as const;
-
-const technologyProviders = [
-  {
-    name: "OpenClaw",
-    href: "https://openclaw.ai",
-    description: "Open-source AI agent framework. The foundation our entire agent fleet runs on.",
-    function: "open-source AI agent orchestration and deployment framework",
-  },
-  {
-    name: "Nous Research",
-    href: "https://nousresearch.com",
-    description: "Hermes Agent — self-improving AI with built-in learning loops. Open-source language models for agentic workflows.",
-    function: "self-improving agentic AI and open-source language models",
-  },
-  {
-    name: "Venice AI",
-    href: "https://venice.ai",
-    description: "Private AI. API pay-per-use inference for privacy-first deployments.",
-    function: "private, pay-per-use inference for privacy-first deployments",
-  },
-  {
-    name: "OpenAI",
-    href: "https://openai.com",
-    description: "GPT models for cloud and production AI direct-report deployments.",
-    function: "GPT model intelligence for production AI direct-report deployments",
-  },
-  {
-    name: "Anthropic",
-    href: "https://anthropic.com",
-    description: "Claude models. Our recommended brain for production AI direct reports.",
-    function: "Claude model intelligence for production AI direct reports",
-  },
-  {
-    name: "EXO Labs",
-    href: "https://github.com/exo-explore/exo",
-    description: "Distributed AI inference across consumer hardware. Run frontier models locally.",
-    function: "distributed local inference across consumer hardware",
-  },
-] as const;
-
-const technologyPartnersJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  name: "AI or Die Technology Partners",
-  itemListElement: technologyProviders.map((provider, index) => ({
-    "@type": "ListItem",
-    position: index + 1,
-    item: {
-      "@type": "Organization",
-      name: provider.name,
-      url: provider.href,
-      description: provider.description,
-    },
-  })),
-};
-
-function DeploymentIcon({ kind }: { kind: "cloud" | "shield" | "server" }) {
-  const base = {
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "currentColor",
-    strokeWidth: 1.8,
-    strokeLinecap: "round" as const,
-    strokeLinejoin: "round" as const,
-    "aria-hidden": true,
-  };
-
-  if (kind === "cloud") {
-    return (
-      <svg className="h-6 w-6" {...base}>
-        <path d="M7.5 18h8.8a4.2 4.2 0 0 0 .3-8.4A5.8 5.8 0 0 0 6 8.7 4.6 4.6 0 0 0 7.5 18Z" />
-      </svg>
-    );
-  }
-
-  if (kind === "shield") {
-    return (
-      <svg className="h-6 w-6" {...base}>
-        <path d="M12 3 5.5 6v5.3c0 4.2 2.7 7.9 6.5 9.7 3.8-1.8 6.5-5.5 6.5-9.7V6L12 3Z" />
-        <path d="m9.2 12 1.8 1.8 3.8-3.8" />
-      </svg>
-    );
-  }
-
-  return (
-    <svg className="h-6 w-6" {...base}>
-      <rect x="3" y="5" width="18" height="14" rx="2.5" />
-      <path d="M7 9h10M7 13h6M9 19v2M15 19v2" />
-    </svg>
-  );
-}
-
 export default function Home() {
   const t = useTranslations();
   const orgJsonLd = {
@@ -239,7 +117,7 @@ export default function Home() {
     "name": "AI or Die",
     "url": "https://aiordie.now",
     "logo": "https://aiordie.now/brand/circle-mark-orange.svg",
-    "description": "AI or Die deploys AI direct reports on your infrastructure, trains your team to run independently, and offers optional advisory support.",
+    "description": "AI or Die deploys AI direct reports on pebble.bot, trains your team to run independently, and offers optional advisory support.",
     "address": [
       { "@type": "PostalAddress", "addressLocality": "Miami", "addressRegion": "FL", "addressCountry": "US" },
       { "@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US" }
@@ -248,7 +126,7 @@ export default function Home() {
     "offers": {
       "@type": "Offer",
       "name": "AI Team Deployment",
-      "price": "5000",
+      "price": "2500",
       "priceCurrency": "USD",
       "description": "One-time deployment model. Training included. Optional advisory."
     }
@@ -260,10 +138,6 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(technologyPartnersJsonLd) }}
       />
 
       {/* Hero */}
@@ -280,7 +154,9 @@ export default function Home() {
               <h1 className="font-space-grotesk text-balance text-5xl font-extrabold tracking-tight text-[var(--text-primary)] md:text-7xl">
                 {t('hero.headline_1')}
                 <br />
-                <span className="text-[var(--accent)]">{t('hero.headline_2')}</span>
+                <span className="text-[var(--accent)]">{t.rich('hero.headline_2', {
+                  platform: (name) => <a href="https://pebble.bot" className="hover:underline">{name}</a>,
+                })}</span>
               </h1>
             </ScrollReveal>
 
@@ -383,90 +259,22 @@ export default function Home() {
 
           <ScrollReveal delayMs={120}>
             <p className="mt-10 max-w-3xl text-[var(--text-secondary)]">
-              High-value leaders drowning in low-value tasks — that&apos;s the founder trap. Your team is doing $330,000 worth of work that AI could handle for $19,400. Most business owners don&apos;t realize the gap until they price it out.
+              Our <Link href="/blog/the-math-ai-employees-vs-hiring" className="text-[var(--accent)] underline">cost comparison</Link> shows how to weigh staff costs against an illustrative $9,700 first-year agent budget. If your team spends $330,000 on this work today, start with the tasks you would actually hand off.
             </p>
           </ScrollReveal>
         </div>
       </section>
 
-      {/* Deployment models */}
-      <section className="px-6 py-16 md:py-20">
-        <div className="mx-auto max-w-6xl">
-          <ScrollReveal>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
-              Deployment Models
-            </p>
-            <h2 className="font-space-grotesk mb-4 text-3xl font-bold tracking-tight md:text-5xl">
-              We deploy where your business already runs.
-            </h2>
-          </ScrollReveal>
-
-          <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {deploymentTiers.map((tier, idx) => (
-              <ScrollReveal key={tier.name} delayMs={idx * 70} className="h-full">
-                <article className={`h-full rounded-2xl border p-6 ${tier.cardClass}`}>
-                  <div className={`mb-3 flex items-center gap-2 ${tier.textClass}`}>
-                    <DeploymentIcon kind={tier.icon} />
-                    <h3 className="font-space-grotesk text-2xl font-bold">{tier.name}</h3>
-                  </div>
-                  <p className={`text-sm leading-relaxed ${tier.textClass}`}>
-                    <span className="font-semibold">For:</span> {tier.forWho}
-                  </p>
-                  <p className={`mt-2 text-sm leading-relaxed ${tier.textClass}`}>
-                    <span className="font-semibold">How:</span> {tier.how}
-                  </p>
-                  <p className={`mt-3 text-xs font-semibold uppercase tracking-[0.12em] ${tier.textClass}`}>
-                    Models: {tier.models}
-                  </p>
-                </article>
-              </ScrollReveal>
-            ))}
-          </div>
-
-          <ScrollReveal delayMs={200}>
-            <p className="mt-8 max-w-3xl text-[var(--text-secondary)]">
-              Our deployments follow the pattern you&apos;ve already established. If your data lives on Google Drive, we deploy in the cloud. If it lives in your data center, we deploy there. We match how you already run your business.
-            </p>
-          </ScrollReveal>
-        </div>
-      </section>
-
-      {/* Powered by */}
       <section className="border-y border-[var(--border)] bg-[var(--bg-secondary)] px-6 py-16 md:py-20">
         <div className="mx-auto max-w-6xl">
           <ScrollReveal>
-            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">
-              Powered By
-            </p>
-            <h2 className="font-space-grotesk mb-4 text-3xl font-bold tracking-tight text-[var(--text-primary)] md:text-5xl">
-              The technology behind AI or Die&apos;s AI direct-report deployments
-            </h2>
+            <p className="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--accent)]">Agent platform</p>
+            <h2 className="font-space-grotesk mb-4 text-3xl font-bold tracking-tight md:text-5xl">Where your agents run</h2>
             <p className="max-w-3xl text-[var(--text-secondary)]">
-              We build on the best. These are the platforms, models, and infrastructure behind every AI or Die deployment.
+              We deploy your agents on <a href="https://pebble.bot" className="text-[var(--accent)] underline">pebble.bot</a>.
+              AI or Die works with you to define each role, configure the agent for the job, and train the people who will work with it.
             </p>
           </ScrollReveal>
-
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {technologyProviders.map((provider, idx) => (
-              <ScrollReveal key={provider.name} delayMs={idx * 70} className="h-full">
-                <a
-                  href={provider.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`AI or Die uses ${provider.name} for ${provider.function}. Visit ${provider.name} website.`}
-                  className="group block h-full rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[var(--accent-border)] hover:shadow-[0_14px_34px_-24px_var(--accent)]"
-                >
-                  <h3 className="font-space-grotesk text-3xl font-bold tracking-tight text-[var(--text-primary)] transition-colors duration-300 group-hover:text-[var(--accent)]">
-                    {provider.name}
-                  </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-[var(--text-secondary)]">{provider.description}</p>
-                  <p className="mt-5 text-xs font-semibold uppercase tracking-[0.14em] text-[var(--text-muted)]">
-                    Visit provider →
-                  </p>
-                </a>
-              </ScrollReveal>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -637,7 +445,7 @@ export default function Home() {
             {[
               {
                 title: "1. DEPLOY",
-                text: "Assess, design, build, and deploy on your infrastructure. Then we hand over access.",
+                text: "Assess, design, build, and deploy on pebble.bot. Then we hand over access.",
               },
               {
                 title: "2. TRAIN",
@@ -735,10 +543,10 @@ export default function Home() {
       <section className="px-6 py-12">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 rounded-2xl border border-[var(--border)] bg-[var(--bg-card)] px-6 py-5">
           <p className="text-sm font-semibold text-[var(--text-primary)]">
-            Deployment pricing starts at $5,000 one-time. Training included. Advisory optional.
+            Deployment pricing starts at $2,500 one-time. Training included. Advisory optional.
           </p>
           <Link href="/pricing" className="text-sm font-semibold text-[var(--accent)] hover:underline">
-            Deploy your AI team →
+            See deployment prices →
           </Link>
         </div>
       </section>
@@ -765,16 +573,14 @@ export default function Home() {
               <article className="rounded-2xl border border-emerald-500/35 bg-emerald-500/10 p-8">
                 <p className="mb-2 text-xs font-semibold uppercase tracking-[0.15em] text-emerald-700 dark:text-emerald-300">{t('math.new_label')}</p>
                 <div className="font-space-grotesk text-5xl font-bold text-[var(--text-primary)]">
-                  $<AnimatedCounter to={19.4} decimals={1} suffix="K" />
+                  $<AnimatedCounter to={9.7} decimals={1} suffix="K" />
                 </div>
-                <p className="mt-3 text-sm text-[var(--text-secondary)]">Equivalent coverage with AI direct reports running full-time, all year.</p>
+                <p className="mt-3 text-sm text-[var(--text-secondary)]">Illustrative first-year cost for three agents, including setup. See our cost comparison for the assumptions.</p>
               </article>
             </ScrollReveal>
           </div>
         </div>
       </section>
-
-      <ArchitectureDiagram />
 
       {/* Final CTA */}
       <section className="mesh-bg border-t border-[var(--border)] px-6 py-20 text-center md:py-24">

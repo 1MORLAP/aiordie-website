@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s — AI or Die",
   },
   description:
-    "Your AI team. Your infrastructure. Your control. We deploy them. You own them.",
+    "AI or Die deploys your agents on pebble.bot and trains your team to use them.",
   icons: {
     icon: "/icon.svg",
     apple: "/icon.svg",
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: "website",
     title: "AI or Die — Deploy + Train + Advise",
     description:
-      "We deploy AI direct reports on your infrastructure, train your team, and offer optional advisory.",
+      "We deploy AI direct reports on pebble.bot, train your team, and offer optional advisory.",
     url: "https://aiordie.now",
     siteName: "AI or Die",
     locale: "en_US",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AI or Die — Deploy + Train + Advise",
     description:
-      "Your AI team. Your infrastructure. Your control. We deploy them. You own them.",
+      "AI or Die deploys your agents on pebble.bot and trains your team to use them.",
     site: "@aiordie",
   },
   robots: {

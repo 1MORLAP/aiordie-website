@@ -4,18 +4,18 @@ import ScrollReveal from "@/components/ScrollReveal";
 export const metadata: Metadata = {
   title: "Pricing — Deploy + Train + Advise",
   description:
-    "One-time deployment pricing for AI direct reports you own. Training is included. Advisory is optional.",
+    "One-time pricing for AI or Die agent deployments on pebble.bot. Training is included; ongoing advisory is optional.",
   openGraph: {
     title: "AI or Die Pricing — Deploy + Train + Advise",
     description:
-      "We build it. You own it. You run it. One-time deployment plus optional advisory.",
+      "AI or Die sets up your agents on pebble.bot for a one-time fee. Compare team sizes and optional advisory plans.",
     url: "https://aiordie.now/pricing",
   },
   twitter: {
     card: "summary_large_image",
     title: "AI or Die Pricing — Deploy + Train + Advise",
     description:
-      "Your AI team. Your infrastructure. Your control. We deploy them. You own them.",
+      "AI or Die deploys your agents on pebble.bot and trains your team to use them.",
   },
   alternates: { canonical: "https://aiordie.now/pricing" },
 };
@@ -29,7 +29,7 @@ const faqJsonLd = {
       name: "Do you run the agents after deployment?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. We deploy on your infrastructure, hand over access, and train your team to run it independently.",
+        text: "No. We deploy your agents on pebble.bot and train your team to run them. Ongoing advisory is optional.",
       },
     },
     {
@@ -45,7 +45,7 @@ const faqJsonLd = {
       name: "What is included in every deployment tier?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Discovery call, custom agent design, deployment on your infrastructure, hands-on training, runbook, AI first-line support training, and 5 hours of post-deploy advisory.",
+        text: "Discovery call, custom agent design, deployment on pebble.bot, hands-on training, runbook, AI first-line support training, and 5 hours of post-deploy advisory.",
       },
     },
     {
@@ -64,18 +64,18 @@ const CONSULT_URL = "https://calendar.notion.so/meet/tomaszwojewoda/aod";
 const deploymentTiers = [
   {
     name: "STARTER",
-    price: "$5,000",
+    price: "$2,500",
     detail: "1-2 agents",
     points: [
       "Discovery + design",
-      "Deployment on your infrastructure",
+      "Deployment on pebble.bot",
       "Hands-on training + runbook",
       "5 hours post-deploy advisory",
     ],
   },
   {
     name: "GROWTH",
-    price: "$10,000",
+    price: "$5,000",
     detail: "3-5 agents",
     points: [
       "Everything in Starter",
@@ -86,7 +86,7 @@ const deploymentTiers = [
   },
   {
     name: "SCALE",
-    price: "$15,000–$20,000",
+    price: "$7,500–$10,000",
     detail: "6-10 agents",
     points: [
       "Full AI workforce design",
@@ -111,19 +111,19 @@ const deploymentTiers = [
 const advisoryTiers = [
   {
     name: "LIGHT",
-    price: "$1,500/mo",
+    price: "$750/mo",
     detail: "4 hours / month",
     points: ["Monthly review", "Async support", "Problem-solving sessions"],
   },
   {
     name: "STANDARD",
-    price: "$2,500/mo",
+    price: "$1,250/mo",
     detail: "8 hours / month",
     points: ["Strategy sessions", "New agent design", "Priority advisory queue"],
   },
   {
     name: "PRIORITY",
-    price: "$4,000/mo",
+    price: "$2,000/mo",
     detail: "16 hours / month",
     points: ["Priority response", "Roadmapping", "High-frequency advisory access"],
   },
@@ -142,8 +142,8 @@ export default function PricingPage() {
               Deploy + Train + Advise
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[var(--text-secondary)]">
-              One-time deployment. Included training. Optional advisory. We deploy AI direct reports on your infrastructure,
-              then hand over control.
+              AI or Die deploys your agents on <a href="https://pebble.bot" className="text-[var(--accent)] underline">pebble.bot</a> for a one-time fee.
+              Training is included, and you can add advisory hours if you need them.
             </p>
             <div className="mt-6 inline-flex rounded-full border border-[var(--accent-border)] bg-[var(--accent-subtle)] px-4 py-2 text-sm font-semibold text-[var(--accent)]">
               AI support is free. Human support is premium.
@@ -229,7 +229,7 @@ export default function PricingPage() {
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent)]">Service model</p>
               <h3 className="font-space-grotesk mt-2 text-2xl font-bold text-[var(--text-primary)]">Three phases</h3>
               <ul className="mt-4 space-y-3 text-sm text-[var(--text-secondary)]">
-                <li><strong>1. DEPLOY:</strong> assess, design, build, deploy on your infrastructure, hand over access.</li>
+                <li><strong>1. DEPLOY:</strong> assess, design, build, deploy on pebble.bot, hand over access.</li>
                 <li><strong>2. TRAIN:</strong> train your team, deliver runbooks, teach ownership workflows.</li>
                 <li><strong>3. ADVISE:</strong> optional expert support for edge cases and new initiatives.</li>
               </ul>
@@ -253,23 +253,18 @@ export default function PricingPage() {
       <section className="border-y border-[var(--border)] bg-[var(--bg-secondary)] px-6 py-16">
         <div className="mx-auto max-w-6xl">
           <ScrollReveal>
-            <h2 className="font-space-grotesk mb-6 text-3xl font-bold tracking-tight md:text-5xl">How we differ</h2>
+            <h2 className="font-space-grotesk mb-6 text-3xl font-bold tracking-tight md:text-5xl">Questions about deployment</h2>
           </ScrollReveal>
           <div className="grid gap-4 md:grid-cols-2">
-            {[
-              ["Them: Let us run your AI.", "Us: We build it. You own it. You run it."],
-              ["Them: Our platform hosts your agents.", "Us: Your platform hosts your agents."],
-              ["Them: Share your API keys with us.", "Us: We never see your API keys."],
-              ["Them: Cancel and lose everything.", "Us: Cancel and keep everything."],
-            ].map((pair) => (
-              <div key={pair[0]} className="rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-5">
-                <p className="text-sm text-[var(--text-muted)]">{pair[0]}</p>
-                <p className="mt-2 text-sm font-semibold text-[var(--text-primary)]">{pair[1]}</p>
-              </div>
+            {faqJsonLd.mainEntity.map((question) => (
+              <article key={question.name} className="rounded-xl border border-[var(--border)] bg-[var(--bg-card)] p-5">
+                <h3 className="font-semibold text-[var(--text-primary)]">{question.name}</h3>
+                <p className="mt-2 text-sm text-[var(--text-secondary)]">{question.acceptedAnswer.text}</p>
+              </article>
             ))}
           </div>
           <p className="mt-6 text-sm text-[var(--text-secondary)]">
-            Clients pay providers directly for 1Password, LLM API keys, hosting, and Discord or Telegram workflows. Slack is supported.
+            You pay providers directly for any third-party tools or model usage your team needs. Those charges are separate from our deployment and advisory fees.
           </p>
         </div>
       </section>

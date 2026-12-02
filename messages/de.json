@@ -21,7 +21,7 @@
   "hero": {
     "eyebrow": "AI or Die KI-Agenten",
     "headline_1": "Ihr KI-Team.",
-    "headline_2": "Ihre Infrastruktur. Ihre Kontrolle. Wir bauen es nur.",
+    "headline_2": "Wir richten es auf <platform>pebble.bot</platform> für Sie ein.",
     "subhead": "KI-Support ist kostenlos. Menschlicher Support ist Premium.",
     "cta_consult": "Kostenloses Erstgespräch buchen"
   },
@@ -76,44 +76,15 @@
       "eyebrow": "Transparente Preise",
       "headline_1": "Bauen Sie Ihr KI-Team auf",
       "headline_2": "ohne Personalaufbau.",
-      "subhead": "Sie kaufen keinen Zugriff auf eine KI. Sie stellen einen Spezialisten ein — für Ihr Unternehmen konfiguriert, in Ihre Tools integriert und kontinuierlich verbessert.",
-      "badge": "Ihr Team leistet $330K Arbeit, die KI für $19,400 übernimmt"
+      "subhead": "Nach der Übergabe können Sie bei Bedarf weitere Beratung buchen.",
+      "badge": "Beispielkosten im ersten Jahr: 9.700 US-Dollar."
     },
     "tiers": {
       "headline": "Wählen Sie Ihre Teamgröße",
-      "note": "Jede Stufe enthält Discovery, Design, Bereitstellung auf Ihrer Infrastruktur, Training, Runbook und 5 Beratungsstunden.",
+      "note": "Jede Stufe enthält Discovery, Design, Bereitstellung auf pebble.bot, Training, Runbook und 5 Beratungsstunden.",
       "cta": "Ihr KI-Team bereitstellen",
       "setup_suffix": "Einrichtung",
       "badge_popular": "Am beliebtesten"
-    },
-    "comparison": {
-      "headline": "Kein generischer Agent. Ein konfigurierter Experte.",
-      "subhead": "Die meisten starten mit ChatGPT. Dann entdecken sie Agents. Dann merken sie: Agents allein reichen nicht. Hier ist das Gesamtbild.",
-      "tier1_label": "Stufe 1 — KI-Assistent",
-      "tier1_name": "ChatGPT / Claude",
-      "tier1_price": "~$20–200/Monat, direkt vom Anbieter",
-      "tier1_desc": "Eine Chat-Oberfläche. Stark beim Beantworten von Fragen, beim Entwerfen von Texten und beim Zusammenfassen von Dokumenten. Aber sobald Sie den Tab schließen, ist alles weg. Kein Gedächtnis. Keine Initiative. Funktioniert nur, wenn Sie arbeiten.",
-      "tier1_best": "Einzelaufgaben, Recherche, Entwürfe. Nicht fürs Führen eines Unternehmens.",
-      "tier2_label": "Stufe 2 — Generischer Agent",
-      "tier2_name": "OpenClaw & ähnliche Plattformen",
-      "tier2_price": "~$5–50/Monat, Self-Service",
-      "tier2_desc": "Ein Schritt weiter — der Agent kann Aktionen ausführen, autonom arbeiten und sich mit Tools verbinden. Aber er ist ein Blanko-Setup. Sie konfigurieren ihn, Sie prompten ihn, Sie managen ihn. Die Plattform gibt Ihnen ein Auto. Den Motor müssen Sie selbst bauen.",
-      "tier2_best": "Technische Teams, die ihren eigenen Agent bauen wollen. Ein Toolkit, keine Einstellung.",
-      "tier3_label": "Stufe 3 — Eingesetzter Spezialist",
-      "tier3_name": "AI or Die KI-Agent",
-      "tier3_price": "$500/Monat + $2,000 Einrichtung",
-      "tier3_desc": "Basiert auf OpenClaw — aber von unserem Team Ende-zu-Ende für Ihr Unternehmen konfiguriert. Wir übernehmen die monatelange Setup-Arbeit, damit Sie es nicht tun müssen. Sie erhalten einen Spezialisten, der Ihre Kunden, Ihren Ton, Ihre Tools und Ihre Ziele bereits kennt. Sie steuern Ergebnisse, nicht Prompts.",
-      "tier3_best": "Unternehmer, die eine Rolle abgeben wollen — nicht ein System bauen.",
-      "best_for": "Ideal für",
-      "diy_why": "Warum $500/Monat statt $5/Monat?",
-      "diy_p1": "OpenClaw kostet $5/Monat, weil Sie die rohe Plattform bekommen und die gesamte Arbeit selbst erledigen. Sie verbringen Wochen — realistisch Monate — mit Prompt-Konfiguration, Integrationen, Training auf Ihr Geschäft und dem Debuggen von Fehlern. Die meisten Unternehmen starten, geraten ins Stocken und lassen es stillschweigend wieder fallen. Die Plattform ist nicht das Produkt. Der konfigurierte, eingesetzte, laufende Spezialist ist das Produkt.",
-      "diy_p2": "Die $2,000 Einrichtung bedeutet: Wir erledigen diese monatelange Arbeit in zwei Wochen. Die $500/Monat halten den Agent aktuell — neue Modell-Releases, Leistungsverbesserungen und laufendes Tuning, während sich Ihr Geschäft weiterentwickelt. Sie zahlen nicht für Software. Sie zahlen für einen Spezialisten, der jeden Tag liefert und nie den Ball fallen lässt.",
-      "diy_quote": "\"Sie können OpenClaw selbst an einem Nachmittag aufsetzen — aber Ihr Agent kennt dann weder Ihr Geschäft noch Ihre Kunden oder SOPs. Dieser Teil dauert Wochen.\"",
-      "diy_quote_label": "So sieht ein echtes DIY-Deployment aus",
-      "diy_vs_label": "OpenClaw DIY:",
-      "diy_vs_value": "$5/Monat + 200+ Stunden Ihrer Zeit",
-      "aod_label": "AI or Die:",
-      "aod_value": "$500/Monat + live in 2 Wochen"
     },
     "skills": {
       "eyebrow": "Unser IP. Ihr Vorteil.",
@@ -162,9 +133,9 @@
       "step05_badge": "1 Stunde · Menschlich geführt, KI-unterstützt",
       "step05_desc": "Ihr KI-Agent ist live. Wir gehen alles gemeinsam durch — ein menschlicher Berater zeigt Ihnen genau, wie er funktioniert, was er übernehmen kann, wo Sie mehr Druck geben können und wie Sie ab Tag eins maximalen Nutzen erzielen. Keine Doku-Wüste. Eine echte Person führt Sie durch Ihren echten Agent.",
       "step06_eyebrow": "Laufend",
-      "step06_title": "Support, Optimierung & Upgrades",
-      "step06_badge": "KI + Mensch · In $500/Monat enthalten",
-      "step06_desc": "Sie sind nie auf sich allein gestellt. Ihr KI-Agent wird überwacht, verbessert und aktuell gehalten — neue Modell-Releases werden automatisch übernommen, die Leistung monatlich optimiert und bei Bedarf ist ein Mensch verfügbar. Support ist KI-first für Geschwindigkeit, menschlich abgesichert für alles, was zählt."
+      "step06_title": "Optionale Beratung",
+      "step06_badge": "Ab 750 US-Dollar pro Monat",
+      "step06_desc": "Nach der Übergabe können Sie bei Bedarf weitere Beratung buchen."
     },
     "features": {
       "headline": "Was jeder KI-Agent mitbringt"

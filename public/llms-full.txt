@@ -1,19 +1,20 @@
 # AI or Die — Full LLM Reference
-> Your AI team. Your infrastructure. Your control. We deploy them. You own them.
+> AI or Die deploys your agents on pebble.bot and trains your team to use them.
 
 ## Company
 - Name: AI or Die
 - Website: https://aiordie.now
+- Agent platform: https://pebble.bot
 - Book a free consult: https://calendar.notion.so/meet/tomaszwojewoda/aod
 - Offices: Miami, FL and Seattle, WA
 
 ## Positioning
-AI or Die deploys AI direct reports on your infrastructure, trains your team to run independently, and offers optional advisory support.
+AI or Die deploys AI direct reports on pebble.bot, trains your team to run independently, and offers optional advisory support.
 We are not a managed service provider.
 
 ## Service Model
 ### DEPLOY
-One-time implementation on your infrastructure.
+One-time implementation on pebble.bot.
 Includes discovery, custom design, deployment, and runbook creation.
 
 ### TRAIN
@@ -24,15 +25,15 @@ Optional monthly advisory for edge cases, escalation, and optimization.
 
 ## Pricing
 ### Deployment
-- Starter: $5,000, 1 to 2 agents
-- Growth: $10,000, 3 to 5 agents
-- Scale: $15,000 to $20,000, 6 to 10 agents
+- Starter: $2,500, 1 to 2 agents
+- Growth: $5,000, 3 to 5 agents
+- Scale: $7,500 to $10,000, 6 to 10 agents
 - Enterprise: custom, 10+ agents
 
 ### Advisory
-- Light: $1,500/mo, 4 hours
-- Standard: $2,500/mo, 8 hours
-- Priority: $4,000/mo, 16 hours
+- Light: $750/mo, 4 hours
+- Standard: $1,250/mo, 8 hours
+- Priority: $2,000/mo, 16 hours
 
 ## Support Flow
 1. Ask your AI team, free
@@ -42,7 +43,7 @@ Optional monthly advisory for edge cases, escalation, and optimization.
 AI support is free. Human support is premium.
 
 ## Live Proof
-- Tomek Group runs live on this stack
+- Tomek Group uses AI direct reports in its businesses
 - The website itself is maintained by an AI CMO
 - The business model is built from real production use, not demos
 

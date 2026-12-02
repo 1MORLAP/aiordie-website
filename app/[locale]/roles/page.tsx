@@ -266,7 +266,7 @@ export default async function RolesPage() {
         <div className="relative z-10 mx-auto max-w-6xl">
           <ScrollReveal>
             <div className="glass-badge mb-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent)]">
-              <span className="status-dot" /> OpenClaw ecosystem breadth
+              <span className="status-dot" /> AI or Die role library
             </div>
           </ScrollReveal>
 
@@ -297,7 +297,7 @@ export default async function RolesPage() {
                 8 core departments
               </div>
               <div className="stat-pill rounded-full px-4 py-2 text-sm font-medium text-[var(--text-primary)]">
-                5,400+ OpenClaw skills
+                Agents deployed on <a href="https://pebble.bot" className="underline">pebble.bot</a>
               </div>
             </div>
           </ScrollReveal>

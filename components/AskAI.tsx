@@ -21,13 +21,13 @@ const FAQ_BANK: FaqEntry[] = [
     topic: "what-we-do",
     keywords: ["what", "do", "service", "offer", "direct reports", "agent", "aiordie"],
     answer:
-      "AI or Die deploys AI direct reports to your existing leaders (CMO, CTO, CRO, CFO, CPO, CLO). Your humans keep strategy ownership while AI handles execution 24/7.",
+      "AI or Die deploys agents on pebble.bot for your existing leaders (CMO, CTO, CRO, CFO, CPO, CLO). Your humans keep strategy ownership while AI handles execution 24/7.",
   },
   {
     topic: "pricing",
     keywords: ["price", "pricing", "cost", "setup", "monthly", "bundle", "contract"],
     answer:
-      "Deployment starts at $5,000 for Starter (1–2 agents), $10,000 for Growth (3–5 agents), and $15,000–$20,000 for Scale (6–10 agents). Advisory is optional at $1,500/mo, $2,500/mo, or $4,000/mo depending on support level.",
+      "Deployment starts at $2,500 for Starter (1–2 agents), $5,000 for Growth (3–5 agents), and $7,500–$10,000 for Scale (6–10 agents). Advisory is optional at $750/mo, $1,250/mo, or $2,000/mo depending on support level.",
   },
   {
     topic: "how-it-works",
@@ -45,31 +45,17 @@ const FAQ_BANK: FaqEntry[] = [
     topic: "models",
     keywords: ["model", "anthropic", "openai", "venice", "llm", "brain"],
     answer:
-      "We support Anthropic, OpenAI, and Venice AI. Recommended production setups are Anthropic Max 20x or OpenAI Pro, with Venice AI available for private/on-prem workflows.",
+      "We discuss model choices and any provider fees during setup so you can choose what fits your work.",
   },
   {
-    topic: "deployment-options",
-    keywords: ["deployment", "options", "tiers", "cloud", "private cloud", "on-premise", "on-prem"],
-    answer:
-      "We offer 3 deployment tiers: Cloud (public models like Anthropic/OpenAI), Private Cloud (private Venice AI in your dedicated cloud), and On-Premise (everything on your hardware using self-hosted models or Venice on-prem).",
+    topic: "deployment-platform",
+    keywords: ["pebble", "platform", "deployment", "cloud", "on-premise", "on premise", "on-prem", "air-gapped"],
+    answer: "We deploy agents on pebble.bot. If you have specific hosting requirements, bring them to the consult so we can check the fit.",
   },
   {
-    topic: "data-private",
-    keywords: ["is my data private", "data private", "private", "secure", "sensitive", "regulated"],
-    answer:
-      "Yes — if you need stricter privacy than public cloud, choose Private Cloud or On-Premise. Private Cloud keeps data and models inside your private environment; On-Premise keeps everything on your hardware.",
-  },
-  {
-    topic: "on-premise",
-    keywords: ["can you deploy on-premise", "on-premise", "on premise", "data center", "server closet", "air-gapped"],
-    answer:
-      "Yes. We can deploy fully on-premise: models, agents, orchestration, and data all run on your hardware, including data-center and air-gapped environments.",
-  },
-  {
-    topic: "data-privacy-tiers",
-    keywords: ["what about data privacy", "privacy", "compliance", "data leaves", "security levels"],
-    answer:
-      "Data privacy is tiered by deployment: Cloud = standard cloud security with public AI providers; Private Cloud = data stays in your private cloud with Venice AI; On-Premise = maximum control, nothing leaves your building.",
+    topic: "data-privacy",
+    keywords: ["private", "security", "privacy", "sensitive", "regulated", "compliance"],
+    answer: "Tell us which data the agent would need and what rules apply. We will review those requirements with you before deployment.",
   },
   {
     topic: "proof",
